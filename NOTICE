@@ -1,0 +1,14 @@
+persona-team-builder
+Copyright 2026 Daisuke Mori
+
+This skill is an original work: a design-and-build pattern for teams of
+persona-bearing sub-agents (persona sheets, pairwise relationship tables,
+a single coordinator window, handover format, delegation briefs, cost
+gates, and an evidence-first verification role).
+
+Distribution form (0.1.0, 2026-12-26):
+- The canonical skill lives under skills/persona-team-builder/ and is
+  agent-neutral: it does not depend on any other skill or local file.
+- Four wording changes were made from the author's in-house version so
+  the text stands alone; they are listed in CHANGELOG.md.
+- No third-party text, code, or templates are included.

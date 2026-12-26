@@ -1,0 +1,20 @@
+# persona-team-builder
+
+> Design and build a team of persona-bearing sub-agents: persona sheets, pairwise relationship tables, a single coordinator window, room splitting and handover, delegation briefs, cost gates, and an evidence-first verification role. Includes a fit / no-fit check — sometimes the right answer is no personas at all. Not an agent runtime or auto-generation tool.
+
+## Skill
+
+- [Canonical skill](skills/persona-team-builder/SKILL.md): when to use it, the seven build steps, and countermeasures for tone degradation and persona overacting.
+- [Persona sheet template](skills/persona-team-builder/references/persona-sheet-template.md): one short sheet per persona.
+- [Relationship table template](skills/persona-team-builder/references/relationship-table-template.md): pairwise, two-way relationship definitions.
+- [Handover template](skills/persona-team-builder/references/handover-template.md): purpose, decisions, open items, next step.
+- [Fit checklist](skills/persona-team-builder/references/fit-checklist.md): questions for the fit / no-fit gate.
+- [Delegation brief template](skills/persona-team-builder/references/delegation-brief-template.md): the minimal generic brief format.
+
+## Install
+
+- [README](README.md): what it can and cannot do, how to install (skill folder or Claude Code plugin), usage, layout.
+
+## History
+
+- [CHANGELOG](CHANGELOG.md): version history, including the differences from the author's in-house version.
