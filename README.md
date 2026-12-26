@@ -5,7 +5,7 @@
 - 正本スキル: `skills/persona-team-builder/SKILL.md`（エージェント非依存）
 - Claude Code: このフォルダはプラグインとして読み込めます（`.claude-plugin/plugin.json`）
 - LLM向け索引: `llms.txt`
-- 版: 0.1.0
+- 版: 0.1.1
 - 公開先: https://github.com/dskmraug/persona-team-builder （名義: Daisuke Mori）
 
 ## できること
@@ -68,7 +68,7 @@ LICENSE           MIT License
 
 ## サポート
 
-Issue は歓迎します。ただし、修正や更新はベストエフォートであり、対応を約束するものではありません。
+Issue は歓迎します。不具合や分かりにくい点があれば、修正・更新で対応します（対応時期はお約束しません）。
 
 ## ライセンス
 
