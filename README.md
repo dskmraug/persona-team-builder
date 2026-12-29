@@ -4,8 +4,9 @@
 
 - 正本スキル: `skills/persona-team-builder/SKILL.md`（エージェント非依存）
 - Claude Code: このフォルダはプラグインとして読み込めます（`.claude-plugin/plugin.json`）
+- Codex: スキルフォルダを `~/.codex/skills/` へ置く形で使えます
 - LLM向け索引: `llms.txt`
-- 版: 0.1.1
+- 版: 0.1.2
 - 公開先: https://github.com/dskmraug/persona-team-builder （名義: Daisuke Mori）
 
 ## できること
@@ -34,6 +35,9 @@
 ```bash
 # 例: Claude Code のユーザースキル置き場へ
 cp -r skills/persona-team-builder ~/.claude/skills/
+
+# 例: Codex のユーザースキル置き場へ
+cp -r skills/persona-team-builder ~/.codex/skills/
 ```
 
 Claude Code のプラグインとして試す場合:
