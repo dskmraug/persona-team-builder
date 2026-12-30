@@ -6,6 +6,7 @@
 - Claude Code: このフォルダはプラグインとして読み込めます（`.claude-plugin/plugin.json`）
 - Codex: スキルフォルダを `~/.codex/skills/` へ置く形で使えます
 - Muse: カスタムスキル置き場へスキルフォルダを置く形で使えます
+- Antigravity CLI: スキルフォルダを `~/.gemini/config/skills/` へ置く形で使えます
 - LLM向け索引: `llms.txt`
 - 版: 0.1.3
 - 公開先: https://github.com/dskmraug/persona-team-builder （名義: Daisuke Mori）
@@ -42,6 +43,9 @@ cp -r skills/persona-team-builder ~/.codex/skills/
 
 # 例: Muse のカスタムスキル置き場へ（置き場のパスは環境により異なります）
 cp -r skills/persona-team-builder ~/workspace/custom-skills/
+
+# 例: Antigravity CLI の全体用スキル置き場へ
+cp -r skills/persona-team-builder ~/.gemini/config/skills/
 ```
 
 Claude Code のプラグインとして試す場合:

@@ -9,6 +9,7 @@
 ## 0.1.3 — 2026-12-30
 
 - README と llms.txt の導入案内へ、Muse の置き場（カスタムスキル置き場。例として `~/workspace/custom-skills/` を示し、環境により異なる旨を添えた）を追記。本体と references は無修正。
+- README と llms.txt の導入案内へ、Antigravity CLI の全体用スキル置き場（`~/.gemini/config/skills/`）を追記。Antigravity CLI（agy 1.6.5）での試行で、スキルフォルダをそのまま置く形で使えることを確認済み。
 
 ## 0.1.2 — 2026-12-30
 
