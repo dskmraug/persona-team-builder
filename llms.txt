@@ -13,7 +13,7 @@
 
 ## Install
 
-- [README](README.md): what it can and cannot do, how to install (skill folder, Claude Code plugin, or Codex skill folder), usage, layout.
+- [README](README.md): what it can and cannot do, how to install (skill folder, Claude Code plugin, Codex skill folder, or Muse custom skill folder), usage, layout.
 
 ## History
 
