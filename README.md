@@ -8,7 +8,7 @@
 - Muse: カスタムスキル置き場へスキルフォルダを置く形で使えます
 - Antigravity CLI: スキルフォルダを `~/.gemini/config/skills/` へ置く形で使えます
 - LLM向け索引: `llms.txt`
-- 版: 0.1.3
+- 版: 0.1.4
 - 公開先: https://github.com/dskmraug/persona-team-builder （名義: Daisuke Mori）
 
 ## できること
@@ -32,7 +32,7 @@
 
 ## 入れ方
 
-スキルフォルダへ置く形が基本です。
+スキルフォルダへ置く形が基本です。本体だけでなく、`skills/persona-team-builder/references/` フォルダまで読み取れる置き方・許可で入れてください（参照ファイルへアクセスできない置き方だと、途中で止まります）。
 
 ```bash
 # 例: Claude Code のユーザースキル置き場へ
